@@ -9,6 +9,15 @@ Keskusmuisti | 2 GB
 Levytila | 60 GB
 Verkkokortti | NAT
 
-## ShareX
+## Sovellukset
+Koneeseen asennettiin asennuksen yhteydessä seuraavat ohjelmat:
+1. Chrome
+2. Firefox
+3. Github
+4. ShareX
+
+![Sovellusten Pikakuvakket.](https://github.com/JonVirFIN/Testi/blob/main/Docs/Pictures/Kuvakkeet.png?raw=true)
+
+### ShareX
 Designation location:
       C:\Program Files\ShareX
