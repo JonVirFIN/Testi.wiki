@@ -22,5 +22,11 @@ Koneeseen asennettiin asennuksen yhteydessä seuraavat ohjelmat:
 
 Kuvaruutukaappauksia varten koneeseen asennettiin ShareX-ohjelma. [Ohjevideo](https://www.youtube.com/watch?v=NVOZ9_qmz3Y)
 
-Designation location:
-      C:\Program Files\ShareX
+| Asetus | Arvo |
+|---|---|
+Designation location | C:\Program Files\ShareX
+
+Pikakuvakkeet | desktop shortcut
+Valikkotoiminnot | Upload with ShareX, send to shorcut
+
+Sovellus käynnistyy aina Windowsin käynnistyksen yhteydessä.
