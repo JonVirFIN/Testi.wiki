@@ -9,3 +9,6 @@ Keskusmuisti | 2 GB
 Levytila | 60 GB
 Verkkokortti | NAT
 
+## ShareX
+Designation location:
+      C:\Program Files\ShareX
