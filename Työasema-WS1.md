@@ -25,7 +25,6 @@ Kuvaruutukaappauksia varten koneeseen asennettiin ShareX-ohjelma. [Ohjevideo](ht
 | Asetus | Arvo |
 |---|---|
 Designation location | C:\Program Files\ShareX
-
 Pikakuvakkeet | desktop shortcut
 Valikkotoiminnot | Upload with ShareX, send to shorcut
 
