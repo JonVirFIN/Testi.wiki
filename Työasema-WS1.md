@@ -19,5 +19,8 @@ Koneeseen asennettiin asennuksen yhteydessä seuraavat ohjelmat:
 ![Sovellusten Pikakuvakket.](https://github.com/JonVirFIN/Testi/blob/main/Docs/Pictures/Kuvakkeet.png?raw=true)
 
 ### ShareX
+
+Kuvaruutukaappauksia varten koneeseen asennettiin ShareX-ohjelma. [Ohjevideo](https://www.youtube.com/watch?v=NVOZ9_qmz3Y)
+
 Designation location:
       C:\Program Files\ShareX
